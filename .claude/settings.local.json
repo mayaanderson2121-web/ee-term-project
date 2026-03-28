@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(export NVM_DIR=\"$HOME/.nvm\")",
+      "Bash(. \"$NVM_DIR/nvm.sh\")",
+      "Bash(timeout 3 node index.js)",
+      "Bash(node -e \":*)",
+      "Bash(npx react-scripts:*)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(node seed-algebra.js)",
+      "Bash(node -e \"const db = require\\(''./database''\\); console.log\\(JSON.stringify\\(db.prepare\\(''SELECT * FROM subjects''\\).all\\(\\)\\)\\)\")"
+    ]
+  }
+}

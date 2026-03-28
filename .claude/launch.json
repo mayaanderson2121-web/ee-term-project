@@ -1,0 +1,19 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "Express API Server",
+      "runtimeExecutable": "/Users/mayaanderson/.nvm/versions/node/v20.20.1/bin/node",
+      "runtimeArgs": ["index.js"],
+      "port": 3001,
+      "cwd": "server"
+    },
+    {
+      "name": "React Dev Server",
+      "runtimeExecutable": "/Users/mayaanderson/.nvm/versions/node/v20.20.1/bin/node",
+      "runtimeArgs": ["/Users/mayaanderson/EE Project/client/node_modules/.bin/react-scripts", "start"],
+      "port": 3000,
+      "cwd": "client"
+    }
+  ]
+}
