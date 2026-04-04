@@ -101,17 +101,17 @@ If you haven't already, place the project folder somewhere on your computer (e.g
 Open Terminal, navigate to the project folder, and run:
 
 ```bash
-cd "/Users/mayaanderson/EE Project"
+cd path/to/EE\ Project
 npm run setup
 ```
 
-This installs everything the app needs. You only need to do this once.
+Replace `path/to/EE\ Project` with the actual path to the folder on your computer (e.g., `~/Desktop/EE\ Project` if it's on your Desktop). This installs everything the app needs. You only need to do this once.
 
 ### Step 3 — Start the App
 Every time you want to run the app, open Terminal and run:
 
 ```bash
-cd "/Users/mayaanderson/EE Project"
+cd path/to/EE\ Project
 npm run dev
 ```
 
